@@ -1,45 +1,41 @@
-AbdulWahed-Networking-Lab/
-│
-├── README.md
-├── LICENSE
-├── assets/
-│   ├── banner.png
-│   ├── topology-diagram.png
-│
-├── Cisco/
-│   ├── CCNA/
-│   │   ├── VLANs-and-Trunking.md
-│   │   ├── OSPF-Configuration.md
-│   │   ├── Static-and-Default-Routing.md
-│   ├── CCNP/
-│   │   ├── BGP-and-Route-Reflector.md
-│   │   ├── MPLS-VPN.md
-│   │   ├── Network-Troubleshooting.md
-│
-├── MikroTik/
-│   ├── MTCNA/
-│   │   ├── NAT-and-Firewall.rsc
-│   │   ├── DHCP-and-DNS.rsc
-│   ├── MTCRE/
-│   │   ├── OSPF-and-VPN.rsc
-│
-├── Linux/
-│   ├── Network-Security-Hardening.md
-│   ├── Useful-Commands.md
-│   ├── Scripts/
-│   │   ├── check-network.sh
-│   │   ├── monitor-interfaces.sh
-│
-├── Python/
-│   ├── Automation/
-│   │   ├── cisco-backup.py
-│   │   ├── mikrotik-config-fetch.py
-│   │   ├── ssh-bulk-commands.py
-│   ├── Security/
-│   │   ├── port-scanner.py
-│   │   ├── arp-detector.py
-│
-└── Docs/
-    ├── Certifications.md
-    ├── About-AbdulWahed.md
-    ├── Future-Projects.md
+# ⚡ Abdul Wahed — Networking & Security Engineer
+
+> 🌐 "Connecting networks, automating systems, and securing the future."
+
+![Banner](assets/banner.png)
+
+<p align="center">
+  <a href="https://www.cisco.com/"><img src="https://img.shields.io/badge/Cisco-CCNA%20|%20CCNP-blue?style=for-the-badge&logo=cisco"></a>
+  <a href="https://mikrotik.com/"><img src="https://img.shields.io/badge/MikroTik-MTCNA%20|%20MTCRE-red?style=for-the-badge&logo=mikrotik"></a>
+  <a href="https://www.lpi.org/"><img src="https://img.shields.io/badge/Linux-LPIC1%20|%20Linux+%20Expert-green?style=for-the-badge&logo=linux"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Python-Automation-yellow?style=for-the-badge&logo=python"></a>
+</p>
+
+---
+
+## 🚀 Overview
+
+Welcome to my professional **Networking & Automation Lab** — a curated collection of labs, configurations, and scripts covering:
+
+- 🛰 **Cisco (CCNA, CCNP)** routing & switching
+- 🌍 **MikroTik (MTCNA, MTCRE)** configurations
+- 🧠 **Linux Administration & Security**
+- 🐍 **Python Network Automation**
+- 🔐 **Network Security Tools**
+
+---
+
+## 🧩 Skills Demonstrated
+
+| Area | Tools & Technologies |
+|------|----------------------|
+| **Routing & Switching** | Cisco IOS, MikroTik RouterOS |
+| **Security** | Firewalls, NAT, VPNs, Linux Hardening |
+| **Automation** | Python, Paramiko, Netmiko |
+| **Monitoring** | Bash & Python Scripts |
+| **Operating Systems** | Linux (Ubuntu, Debian, CentOS) |
+
+---
+
+## 📂 Repository Structure
+
